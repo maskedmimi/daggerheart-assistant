@@ -9,5 +9,18 @@ wheels/
 # Virtual environments
 .venv
 
-#Data
+# Tool caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Secrets
+.env
+
+# Data (SRD license not yet verified)
 data/
+
+# Windows metadata files created when copying into WSL
+*:Zone.Identifier
