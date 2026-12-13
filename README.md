@@ -12,7 +12,7 @@ The game is the corpus, not the point: the core code is domain-agnostic, and eve
 
 | Phase | Content | Status |
 |---|---|---|
-| 0 | FastAPI skeleton, Docker, Cloud Run, CI/CD | deployed; CI/CD in progress |
+| 0 | FastAPI skeleton, Docker, Cloud Run, CI/CD | ✅ done |
 | 1 | Rules oracle: hybrid RAG over the SRD, `/ask` with section and page citations | planned |
 | 2 | Evaluation: golden set, retrieval metrics on every push, RAGAS, RAG vs full-SRD-in-context | planned |
 | 3 | Production hardening: access code, rate limit, cost cap, logging of latency and cost | planned |

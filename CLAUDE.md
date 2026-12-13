@@ -45,7 +45,7 @@ Ne pas ajouter d'autre dépendance majeure sans me demander.
 
 ## Phases
 
-- [ ] **Phase 0 : chaîne sans IA.** API FastAPI avec `/health`, Dockerfile, lancement local, tests. Puis déploiement Cloud Run (je crée moi-même le projet GCP, la facturation et l'alerte de budget avant).
+- [x] **Phase 0 : chaîne sans IA.** API FastAPI avec `/health`, Dockerfile, lancement local, tests. Puis déploiement Cloud Run (je crée moi-même le projet GCP, la facturation et l'alerte de budget avant).
 - [ ] **Phase 1 : Oracle des règles.** Extraction du PDF, découpage intelligent (un stat block = un chunk, tableaux préservés), métadonnées (type, tier, classe, page), recherche hybride, endpoint `/ask` avec citation de section et de page.
 - [ ] **Phase 2 : Évaluation.** Golden set d'environ 30 questions (catégories : règle simple, lookup de stat block, multi-étapes, question en français, hors corpus à refuser, hors sujet à refuser). Retrieval à chaque push, RAGAS en nightly ou sur PR, seuil qui fait échouer la CI.
   - Comparaison obligatoire : **RAG contre SRD complet dans le contexte (avec cache de prompt)**, sur précision, coût par question et latence.
@@ -53,7 +53,7 @@ Ne pas ajouter d'autre dépendance majeure sans me demander.
 - [ ] **Phase 4 : Couche agentique.** Outils (`lancer_des`, `tracker_peur`, `chercher_adversaire`, `adapter_adversaire`, `generer_fiches`), serveur MCP, puis comparaison mono-agent contre multi-agent (LangGraph) sur le golden set.
 - [ ] **Phase 5 (bonus) : bot Discord.**
 
-**Phase en cours : Phase 0.** Ne pas commencer une phase suivante sans que je le demande.
+**Phase en cours : aucune. Phase 0 terminée le 2026-12-14 (API, Docker, Cloud Run, CI/CD avec Workload Identity Federation) ; Phase 1 pas encore commencée.** Ne pas commencer une phase suivante sans que je le demande.
 
 ## Structure du repo (cible)
 
